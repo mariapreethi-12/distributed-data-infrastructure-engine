@@ -1,0 +1,5 @@
+{"id":"rec-001","category":"payments","region":"west","source_system":"billing","event_time":"2026-06-01T10:00:00Z","title":"Card authorization latency spike","score":91.2,"payload":{"ingested_by":"java-ingestor"}}
+{"id":"rec-002","category":"orders","region":"east","source_system":"checkout","event_time":"2026-06-01T10:02:00Z","title":"Cart conversion recovery","score":77.5,"payload":{"ingested_by":"java-ingestor"}}
+{"id":"rec-003","category":"inventory","region":"central","source_system":"warehouse","event_time":"2026-06-01T10:04:00Z","title":"SKU replenishment prediction","score":84.8,"payload":{"ingested_by":"java-ingestor"}}
+{"id":"rec-004","category":"payments","region":"west","source_system":"billing","event_time":"2026-06-01T10:05:00Z","title":"Fraud scoring index refresh","score":96.1,"payload":{"ingested_by":"java-ingestor"}}
+{"id":"rec-005","category":"orders","region":"south","source_system":"checkout","event_time":"2026-06-01T10:08:00Z","title":"Promotion eligibility backfill","score":69.3,"payload":{"ingested_by":"java-ingestor"}}

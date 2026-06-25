@@ -1,0 +1,6 @@
+{"id":"rec-001","category":"payments","region":"west","source_system":"billing","event_time":"2026-06-01T10:00:00Z","score":91.2,"title":"Card authorization latency spike","payload":{"amount":184.25}}
+{"id":"rec-002","category":"orders","region":"east","source_system":"checkout","event_time":"2026-06-01T10:02:00Z","score":77.5,"title":"Cart conversion recovery","payload":{"orders":43}}
+{"id":"rec-003","category":"inventory","region":"central","source_system":"warehouse","event_time":"2026-06-01T10:04:00Z","score":84.8,"title":"SKU replenishment prediction","payload":{"sku":"SKU-930"}}
+{"id":"rec-004","category":"payments","region":"west","source_system":"billing","event_time":"2026-06-01T10:05:00Z","score":96.1,"title":"Fraud scoring index refresh","payload":{"model":"risk-v4"}}
+{"id":"rec-005","category":"orders","region":"south","source_system":"checkout","event_time":"2026-06-01T10:08:00Z","score":69.3,"title":"Promotion eligibility backfill","payload":{"campaign":"summer"}}
+

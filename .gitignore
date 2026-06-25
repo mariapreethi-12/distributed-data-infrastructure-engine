@@ -1,0 +1,13 @@
+build/
+cmake-build-*/
+target/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.class
+*.log
+.env
+*.db
+dist/
+

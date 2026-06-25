@@ -1,0 +1,44 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: infrastructure_engine
+      POSTGRES_USER: engine
+      POSTGRES_PASSWORD: engine
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/001-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U engine -d infrastructure_engine"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: ./python-api
+    environment:
+      DATABASE_URL: postgresql://engine:engine@postgres:5432/infrastructure_engine
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data:ro
+      - ./scripts:/app/scripts:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  indexer:
+    build:
+      context: ./cpp-indexer
+    volumes:
+      - ./data:/data:ro
+    command: ["/data/sample_records.jsonl"]
+
+  ingestor:
+    build:
+      context: ./java-ingestor
+    volumes:
+      - ./data:/data
+    command: ["/data/raw_records.csv", "/data/normalized_records.jsonl"]

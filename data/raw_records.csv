@@ -1,0 +1,7 @@
+id,category,region,source_system,event_time,score,title
+rec-001,payments,west,billing,2026-06-01T10:00:00Z,91.2,Card authorization latency spike
+rec-002,orders,east,checkout,2026-06-01T10:02:00Z,77.5,Cart conversion recovery
+rec-003,inventory,central,warehouse,2026-06-01T10:04:00Z,84.8,SKU replenishment prediction
+rec-004,payments,west,billing,2026-06-01T10:05:00Z,96.1,Fraud scoring index refresh
+rec-005,orders,south,checkout,2026-06-01T10:08:00Z,69.3,Promotion eligibility backfill
+
