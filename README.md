@@ -2,6 +2,8 @@
 
 Polyglot data infrastructure engine for ingesting, validating, indexing, and querying high-volume structured records.
 
+![Distributed Data Infrastructure Engine architecture](assets/distributed-data-infrastructure-architecture.png)
+
 The project is intentionally split across three service boundaries:
 
 - `cpp-indexer`: C++17 indexing/search core using hash maps, priority queues, graph traversal, sorting, LRU caching, and inverted indexes.
