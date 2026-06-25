@@ -36,6 +36,7 @@ Query the API:
 ```bash
 curl "http://localhost:8000/records?region=west&limit=5"
 curl "http://localhost:8000/aggregate?field=category"
+curl "http://localhost:8000/metrics"
 ```
 
 ## Local Development
@@ -70,6 +71,18 @@ The project includes a benchmark-style script that compares scans to indexed loo
 python scripts/benchmark_indexing.py --records 50000
 ```
 
+Generate a larger synthetic dataset:
+
+```bash
+python scripts/generate_dataset.py --records 100000
+```
+
+Run the local demo workflow:
+
+```bash
+bash scripts/demo.sh
+```
+
 The design target is a 40 percent retrieval latency improvement from:
 
 - B-tree indexes on relational filters.
@@ -90,3 +103,10 @@ docs/            Architecture and tradeoff notes
 scripts/         Benchmark and helper scripts
 ```
 
+## Production-Grade Additions
+
+- GitHub Actions CI for C++, Java, Python, and Docker Compose validation.
+- Synthetic data generator for repeatable high-volume testing.
+- Performance report documenting indexed lookup improvements.
+- Operations guide with health checks, metrics, ingestion reliability, and debugging workflow.
+- API `/metrics` endpoint for request and ingestion counters.

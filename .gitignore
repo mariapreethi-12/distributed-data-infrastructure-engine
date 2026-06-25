@@ -10,4 +10,6 @@ __pycache__/
 .env
 *.db
 dist/
-
+data/generated_records.*
+data/rejected_records.csv
+data/*.rejected.csv

@@ -41,4 +41,4 @@ services:
       context: ./java-ingestor
     volumes:
       - ./data:/data
-    command: ["/data/raw_records.csv", "/data/normalized_records.jsonl"]
+    command: ["/data/raw_records.csv", "/data/normalized_records.jsonl", "/data/rejected_records.csv"]
